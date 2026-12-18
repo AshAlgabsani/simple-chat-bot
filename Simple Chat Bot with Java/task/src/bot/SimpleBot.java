@@ -37,7 +37,18 @@ public class SimpleBot {
 
         System.out.printf("Your age is %d; that's a good time to start programming!%n", age);
 
-        // Closing Scanner
+        // Count to the user's chosen number
+        System.out.println("Now I will prove to you that I can count to any number you want.");
+
+        // Read a number and count to it here
+        int numberToCountTo = scanner.nextInt();
+
+        for (int i = 0; i <= numberToCountTo; i++) {
+            System.out.printf("%d!%n", i);
+        }
+
+        System.out.println("Completed, have a nice day!");
+
         scanner.close();
     }
 }
