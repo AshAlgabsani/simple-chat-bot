@@ -1,0 +1,23 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+out/
+
+# macOS
+.DS_Store
+
+# Hyperskill metadata
+course-info.yaml
+course-remote-info.yaml
+lesson-info.yaml
+lesson-remote-info.yaml
+task-info.yaml
+task-remote-info.yaml
+
+# Hyperskill exercise descriptions and tests
+task.html
+**/task/test/
